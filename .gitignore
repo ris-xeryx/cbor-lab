@@ -1,0 +1,16 @@
+# Rust
+codigo/parser/target/
+**/*.rs.bk
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Binarios y módulos generados
+*.wasm
+*.o
+*.so
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+Repositorio: https://github.com/cbor-wg/cbor-test-vectors
+
+Commits usados:
+- e70ea1fe07818ec0fb1e402874b0951554485477
+  60 válidos: tests/rfc8949-appendixA/
+  29 inválidos: tests/rfc8949/bad.edn
+- 193f891dbc8e5892a5cf8b44027ceff2920b399d
+  1 de estrés: tests/spike/spike.cbor
+
+Licencia: BSD-2-Clause.

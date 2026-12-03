@@ -1,0 +1,5 @@
+celda	n	mediana_wall_us	mediana_cpu_us	mediana_peak_rss_bytes	mediana_mem_mean_bytes	mediana_mem_samples	limites
+safe/docker	273	1341294	1226687	6868992	1603034	376	0
+safe/wasm	273	254561	242459	20193280	10822058	72	0
+fault/docker	273	1343905	1214799	6893568	1624418	372	9
+fault/wasm	273	253738	244764	20193280	10852138	73	9

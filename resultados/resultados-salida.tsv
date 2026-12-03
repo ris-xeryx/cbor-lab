@@ -1,0 +1,15 @@
+celda	estado_final	n
+safe/docker	ok	183
+safe/docker	reject	90
+safe/wasm	ok	183
+safe/wasm	reject	90
+fault/docker	killed	3
+fault/docker	ok	183
+fault/docker	oom_kill	6
+fault/docker	panic	3
+fault/docker	reject	78
+fault/wasm	ok	183
+fault/wasm	panic	3
+fault/wasm	reject	78
+fault/wasm	trap_fuel	3
+fault/wasm	trap_memory	6

@@ -1,0 +1,27 @@
+[package]
+name = "cbor-lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+publish = false
+description = "Parser CBOR de telemetría para el estudio Docker vs Wasm (perfiles safe/fault)"
+
+[features]
+default = ["safe"]
+safe = []
+fault = []
+
+[dependencies]
+# Decodificador CBOR sin asignaciones. Sin features: no_std, errores sin `String`.
+minicbor = { version = "=2.3.1", default-features = false, features = ["half"] }
+# CLI mínima, sin macros ni dependencias transitivas.
+lexopt = "=0.3.2"
+# Instrumentación del asignador global. Solo se usa para medir; no es seguridad.
+stats_alloc = "=0.1.10"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = "thin"
+strip = true

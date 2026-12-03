@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-11-30T19:54:13Z",
+  "cases": [
+    [
+      "valid-0001",
+      "off"
+    ]
+  ],
+  "reps": 1,
+  "fuel": 45731962,
+  "memoria_bytes": 67108864,
+  "timeout_s": 2,
+  "alloc_threshold": 134217728,
+  "artifacts": {
+    "safe_native": "fc65408251da67b5696465c593089a32811c77a3d7db4729b1e20efbb7a56dd8",
+    "fault_native": "0d54bd25b37f168da0f8512adb56296ca99433fab6356c0a224f013edb25d771",
+    "safe_wasm": "c4ae1330d01ec4c751dff6a03f2959872d15a949020b8e52642342fb9a46005e",
+    "fault_wasm": "a4f96f0f6cafb91d053b57d33bd87c8f695596ad0f97ec73822c7e285206dc0a",
+    "corpus_manifest": "acdd90c89ac6f914dd6210e6a321880c3c5e4de857d27fa4e0daad4137fc3f3c"
+  }
+}
